@@ -1,0 +1,49 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>儍夜 - 主页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+    <main class="home-page">
+
+        <nav class="left-nav" aria-label="作品分类">
+            <a href="digital.html">数字艺术</a>
+            <a href="painting.html">绘画</a>
+            <a href="photography.html">摄影</a>
+            <a href="demo.html">Demo</a>
+        </nav>
+
+        <div class="artwork">
+            <img class="portrait" src="images/portrait.jpg" alt="黑白人物摄影作品">
+            <img class="site-title" src="images/title.svg" alt="儍夜">
+        </div>
+
+        <div class="right-text">
+            <p>简介</p>
+            <p>联系方式</p>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅模式" aria-pressed="false">
+            <span class="dark-label">深</span> /
+            <span class="light-label">浅</span>
+        </button>
+
+    </main>
+
+    <script>
+        const button = document.getElementById("themeToggle");
+
+        button.addEventListener("click", function () {
+            const isDark = document.body.classList.toggle("dark-mode");
+            button.setAttribute("aria-pressed", isDark);
+        });
+    </script>
+
+</body>
+</html>
